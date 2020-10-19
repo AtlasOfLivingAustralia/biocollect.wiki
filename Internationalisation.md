@@ -1,4 +1,3 @@
-# Internationalisation
 Internationalisation or i18n for short is supported by Grails. However, its use is limited to server side i.e. GSP pages, controller methods etc. This wiki article explains how to implement it in JavaScript file and HTML.
 
 ## Basic requirement
