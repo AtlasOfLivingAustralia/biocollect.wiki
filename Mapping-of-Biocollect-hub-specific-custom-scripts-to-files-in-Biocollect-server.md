@@ -22,17 +22,36 @@ Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scrip
 
 Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/DebrisTableRow.js
 
+File - https://dl.dropbox.com/s/d6tr2lqnvd0jcuf/DebrisTableRow.min.js?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/rarc-SiteAndEventDetails/DebrisTableRow.min.js
+
+Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/DebrisTableRow.min.js
+
 File - https://dl.dropbox.com/s/bx89xwobzp8yerq/FeatureTableRow.js?dl=0
 
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/rarc-SiteAndEventDetails/FeatureTableRow.js
 
 Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/FeatureTableRow.js
 
+File - https://dl.dropbox.com/s/cjqrn6rt6602lgx/FeatureTableRow.min.js?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/rarc-SiteAndEventDetails/FeatureTableRow.min.js
+
+Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/FeatureTableRow.min.js
+
 File - https://dl.dropbox.com/s/8tesww79r304hyj/overallQuality.js?dl=0
 
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/rarc-SiteAndEventDetails/overallQuality.js
 
 Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/overallQuality.js
+
+File - https://dl.dropbox.com/s/svbt8rur6lr3z89/overallQuality.min.js?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/rarc-SiteAndEventDetails/overallQuality.min.js
+
+Server Path - /data/biocollect/scripts/rarc/eventAndLocationDetails/overallQuality.min.js
+
 
 ***
 
@@ -55,6 +74,12 @@ File - https://dl.dropbox.com/s/qdv5zznw7grsuy1/taxaObservations.js?dl=0
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/actWaterWatch-WaterBugSurvey/taxaObservations.js
 
 Server Path - /data/biocollect/scripts/actWaterwatch/waterBugSurvey/taxaObservations.js
+
+File - https://dl.dropbox.com/s/hxtk06ythysu4xr/taxaObservations.min.js?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/actWaterWatch-WaterBugSurvey/taxaObservations.min.js
+
+Server Path - /data/biocollect/scripts/actWaterwatch/waterBugSurvey/taxaObservations.min.js
 
 # Hub - Beach Sand Photo Point Monitoring
 
@@ -106,6 +131,30 @@ Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scrip
 
 Server Path - /data/biocollect/scripts/coralWatch/coralWatch/coralObservation-min.js
 
+File - https://dl.dropboxusercontent.com/s/8nct1vmhq86gpf3/plate.png?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/CoralWatch/plate.png
+
+Server Path - /data/biocollect/scripts/coralWatch/coralWatch/plate.png
+
+File - https://dl.dropboxusercontent.com/s/ksws7ssui4ymrx7/boulder_layout.png
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/CoralWatch/boulder_layout.png
+
+Server Path - /data/biocollect/scripts/coralWatch/coralWatch/boulder_layout.png
+
+File - https://dl.dropboxusercontent.com/s/oyjjsgclz2dw6lw/branching.png?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/CoralWatch/branching.png
+
+Server Path - /data/biocollect/scripts/coralWatch/coralWatch/branching.png
+
+File - https://dl.dropboxusercontent.com/s/hpnxz781h71g164/soft.png?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/CoralWatch/soft.png
+
+Server Path - /data/biocollect/scripts/coralWatch/coralWatch/soft.png
+
 # Hub - BioCondition Site Method
 
 ## Model - BioCondition Site Method
@@ -121,6 +170,18 @@ File - https://dl.dropbox.com/s/5g4cr8l8rg9hn6t/siteBcScoreLite.js?dl=0
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/siteBcScoreLite.js
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/siteBcScoreLite.js
+
+File - https://dl.dropboxusercontent.com/s/xukt2m2lmfsyexq/mini_vegetationTable.json?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/mini_vegetationTable.json
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/mini_vegetationTable.json
+
+File - https://dl.dropboxusercontent.com/s/yjrektmjy0yjt8g/benchmark_data_for_release_v3.1.json?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
 
 # Hub - BioCondition Lite Method
 
