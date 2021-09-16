@@ -198,3 +198,15 @@ File - https://dl.dropbox.com/s/5g4cr8l8rg9hn6t/siteBcScoreLite.js?dl=0
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/siteBcScoreLite.js
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/siteBcScoreLite.js
+
+File - https://dl.dropboxusercontent.com/s/xukt2m2lmfsyexq/mini_vegetationTable.json?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/mini_vegetationTable.json
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/mini_vegetationTable.json
+
+File - https://dl.dropboxusercontent.com/s/yjrektmjy0yjt8g/benchmark_data_for_release_v3.1.json?dl=0
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
