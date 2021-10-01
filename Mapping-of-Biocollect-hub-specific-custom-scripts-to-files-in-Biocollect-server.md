@@ -340,3 +340,11 @@ File - https://dl.dropboxusercontent.com/s/6dgbcwwf644l7mo/density-class.jpg?dl=
 Model path - 
 
 Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/density-class.png
+
+## Model - quadratVoucherCollectionSimple
+
+File - https://dl.dropboxusercontent.com/s/ztcv9wl6626kcjr/Canopy%20%281%29.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/delta/quadratVoucherCollectionSimple/Canopy.png
