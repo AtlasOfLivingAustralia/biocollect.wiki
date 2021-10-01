@@ -239,3 +239,11 @@ Model path -
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/100_x_100m_transect_x_30_quadrat_bird_survey/WhickerRoadWetland3.png
 
+## Model - 100m_transect_x_4_quadrat_bird_survey
+
+File - https://dl.dropboxusercontent.com/s/i9m32t5o9f43442/Folland_Park_transect.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/100m_transect_x_4_quadrat_bird_survey/Folland_Park_transect.png
+
