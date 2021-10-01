@@ -286,3 +286,11 @@ File - https://dl.dropboxusercontent.com/s/ozz6l0xlh0frc2i/Barker%20Inlet%20Nort
 Model path - 
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/barkerInletNorth200mx200mTransect/BarkerInletNorthWetland5.png
+
+## Model - barkerInletSouth200mx200mTransect
+
+File - https://dl.dropboxusercontent.com/s/q10oahwzjemmuhs/Barker%20Inlet%20South%20Wetland3.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/barkerInletSouth200mx200mTransect/BarkerInletSouthWetland3.png
