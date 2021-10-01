@@ -324,3 +324,19 @@ File - https://dl.dropboxusercontent.com/s/ysd0nsm6m6g7vsb/Algae_on_shore_2.JPG?
 Model path - 
 
 Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/Algae_on_shore_2.png
+
+# Hub - Delta
+
+## Model - quadratSamplingComprehensive
+
+File - https://dl.dropboxusercontent.com/s/ztcv9wl6626kcjr/Canopy%20%281%29.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/Canopy.png
+
+File - https://dl.dropboxusercontent.com/s/6dgbcwwf644l7mo/density-class.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/density-class.png
