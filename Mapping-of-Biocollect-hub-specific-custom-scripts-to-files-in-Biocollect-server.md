@@ -255,3 +255,10 @@ Model path -
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/200m_transect_x_4_quadrat_bird_survey/River_Torrens_Linear_Park.png
 
+## Model - 200m_transect_x_8_quadrat_bird_survey
+
+File - https://dl.dropboxusercontent.com/s/9ulhtu0ijo7lldy/Mutton%20Cove%20survey.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/200m_transect_x_8_quadrat_bird_survey/MuttonCoveSurvey.png
