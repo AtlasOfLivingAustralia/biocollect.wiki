@@ -210,3 +210,22 @@ File - https://dl.dropboxusercontent.com/s/yjrektmjy0yjt8g/benchmark_data_for_re
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/benchmark_data_for_release_v3.1.json
+
+File - https://dl.dropbox.com/s/dbgontrp7w7ndjy/transect%20method.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/transectmethod.png
+
+File - https://dl.dropbox.com/s/mwohd8ynihw7del/EDL%20diagram.png?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/EDLdiagram.png
+
+File - https://dl.dropbox.com/s/3knbg1asz3bzokh/vegetation%20cover.png?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/vegetationcover.png
+
