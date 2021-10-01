@@ -270,3 +270,11 @@ File - https://dl.dropboxusercontent.com/s/cbfajddb1sqyp1z/Dry_Creek_transect.jp
 Model path - 
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/250m_transect_x_5_quadrat_bird_survey/Dry_Creek_transect.png
+
+## Model - 500m_transect_x_20_quadrat_BirdSurvey
+
+File - https://dl.dropboxusercontent.com/s/8s4o68wbjkv88yz/Coastal_Dunes.jpg?dl=0
+
+Model path - 
+
+Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/500m_transect_x_20_quadrat_BirdSurvey/Coastal_Dunes.png
