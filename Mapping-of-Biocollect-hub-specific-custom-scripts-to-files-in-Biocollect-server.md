@@ -213,19 +213,19 @@ Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/benchmark_
 
 File - https://dl.dropbox.com/s/dbgontrp7w7ndjy/transect%20method.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/transectmethod.png
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/transectmethod.png
 
 File - https://dl.dropbox.com/s/mwohd8ynihw7del/EDL%20diagram.png?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/EDLdiagram.png
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/EDLdiagram.png
 
 File - https://dl.dropbox.com/s/3knbg1asz3bzokh/vegetation%20cover.png?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bioConditionSiteAssessment/vegetationcover.png
 
 Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/vegetationcover.png
 
@@ -235,7 +235,7 @@ Server Path - /data/biocollect/scripts/bcc/bioConditionSiteAssessment/vegetation
 
 File - https://dl.dropboxusercontent.com/s/9qx259raoqouj9s/Whicker%20Road%20Wetland3.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/WhickerRoadWetland3.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/100_x_100m_transect_x_30_quadrat_bird_survey/WhickerRoadWetland3.png
 
@@ -243,7 +243,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/1
 
 File - https://dl.dropboxusercontent.com/s/i9m32t5o9f43442/Folland_Park_transect.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/Folland_Park_transect.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/100m_transect_x_4_quadrat_bird_survey/Folland_Park_transect.png
 
@@ -251,7 +251,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/1
 
 File - https://dl.dropboxusercontent.com/s/2nuw0x05m3dwrgn/River_Torrens_Linear_Park.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/River_Torrens_Linear_Park.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/200m_transect_x_4_quadrat_bird_survey/River_Torrens_Linear_Park.png
 
@@ -259,7 +259,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/2
 
 File - https://dl.dropboxusercontent.com/s/9ulhtu0ijo7lldy/Mutton%20Cove%20survey.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/MuttonCoveSurvey.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/200m_transect_x_8_quadrat_bird_survey/MuttonCoveSurvey.png
 
@@ -267,7 +267,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/2
 
 File - https://dl.dropboxusercontent.com/s/cbfajddb1sqyp1z/Dry_Creek_transect.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/Dry_Creek_transect.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/250m_transect_x_5_quadrat_bird_survey/Dry_Creek_transect.png
 
@@ -275,7 +275,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/2
 
 File - https://dl.dropboxusercontent.com/s/8s4o68wbjkv88yz/Coastal_Dunes.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/Coastal_Dunes.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/500m_transect_x_20_quadrat_BirdSurvey/Coastal_Dunes.png
 
@@ -283,7 +283,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/5
 
 File - https://dl.dropboxusercontent.com/s/ozz6l0xlh0frc2i/Barker%20Inlet%20North%20Wetland5.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/BarkerInletNorthWetland5.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/barkerInletNorth200mx200mTransect/BarkerInletNorthWetland5.png
 
@@ -291,7 +291,7 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/b
 
 File - https://dl.dropboxusercontent.com/s/q10oahwzjemmuhs/Barker%20Inlet%20South%20Wetland3.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/PortAdelaideEnfieldFlora%26FaunaMonitoring/BarkerInletSouthWetland3.png
 
 Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/barkerInletSouth200mx200mTransect/BarkerInletSouthWetland3.png
 
@@ -303,25 +303,25 @@ Server Path - /data/biocollect/scripts/PortAdelaideEnfieldFloraFaunaMonitoring/b
 
 File - https://dl.dropboxusercontent.com/s/yhr3zh7lcp3olex/Black%20ooze%20image.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/coorongWatch/BlackOozeImage.png
 
 Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/BlackOozeImage.png
 
 File - https://dl.dropboxusercontent.com/s/538l59lu47pjg5x/Algae.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/coorongWatch/Algae.png
 
 Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/Algae.png
 
 File - https://dl.dropboxusercontent.com/s/a670f6gmeket611/Algae_matt_2.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/coorongWatch/Algae_matt_2.png
 
 Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/Algae_matt_2.png
 
 File - https://dl.dropboxusercontent.com/s/ysd0nsm6m6g7vsb/Algae_on_shore_2.JPG?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/coorongWatch/Algae_on_shore_2.png
 
 Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/Algae_on_shore_2.png
 
@@ -331,13 +331,13 @@ Server Path - /data/biocollect/scripts/coorongWatch/coorongWatch/Algae_on_shore_
 
 File - https://dl.dropboxusercontent.com/s/ztcv9wl6626kcjr/Canopy%20%281%29.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/Delta/Canopy.png
 
 Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/Canopy.png
 
 File - https://dl.dropboxusercontent.com/s/6dgbcwwf644l7mo/density-class.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/Delta/density-class.png
 
 Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/density-class.png
 
@@ -345,6 +345,6 @@ Server Path - /data/biocollect/scripts/delta/quadratSamplingComprehensive/densit
 
 File - https://dl.dropboxusercontent.com/s/ztcv9wl6626kcjr/Canopy%20%281%29.jpg?dl=0
 
-Model path - 
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/Delta/Canopy.png
 
 Server Path - /data/biocollect/scripts/delta/quadratVoucherCollectionSimple/Canopy.png
