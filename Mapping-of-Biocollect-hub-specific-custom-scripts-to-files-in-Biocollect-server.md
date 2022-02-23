@@ -348,3 +348,11 @@ File - https://dl.dropboxusercontent.com/s/ztcv9wl6626kcjr/Canopy%20%281%29.jpg?
 Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/Delta/Canopy.png
 
 Server Path - /data/biocollect/scripts/delta/quadratVoucherCollectionSimple/Canopy.png
+
+# Hub - Bushfire Surveyor CSIRO
+
+## Model - bushfireSurveyor
+
+Model path - https://github.com/AtlasOfLivingAustralia/ecodata/blob/master/scripts/models/bushfireSurveyor/bushfireSurveyor.js
+
+Server Path - /data/biocollect/scripts/bushfireSurveyor/bushfireSurveyor/bushfireSurveyor.js
