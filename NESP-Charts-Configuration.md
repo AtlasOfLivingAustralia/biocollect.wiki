@@ -1,5 +1,5 @@
 ## Overview
-This wiki page describes how NESP hub's charts can be configured from a chart config. Almost all front end changes can be carried out by changing the chart configuration which allows high flexibility without changing code.
+This wiki page describes how NESP hub's charts can be configured from a chart configuration file. Almost all front end changes can be carried out by changing the chart configuration which allows high flexibility without changing code.
 
 NESP charts can be found at https://biocollect.ala.org.au/nesp/report/chartList and can only be viewed by ALA admins and NESP hub admins.
 
@@ -128,8 +128,8 @@ Label orientation angle can be set under chartOptions.options.scales.x.ticks.max
 ## How to set chart backend configurations?
 All backend related configurations can be set in 'configuration' section in the chart config.
 
-Any chart specific filters can be specified in configuration.query section as below
-      "configuration": {
-        "query": "-role:logo AND -role:mainImage AND -role:\"\"",
+Any chart specific filters can be specified in configuration.query section as follows
+`      "configuration": {`
+        `"query": "-role:logo AND -role:mainImage AND -role:\"\"",`
 
 
