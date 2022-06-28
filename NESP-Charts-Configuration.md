@@ -70,11 +70,17 @@ Fonts can be adjusted in the font section.
               }
 
 ### How do I show different colours in the sections of pie/ bar chart?
+
+![image](https://user-images.githubusercontent.com/28555025/176068947-79d2966c-5cd3-4861-b0d3-f9873e867594.png)
+
 This can set at 'backgroundColor' section as an array. The values can be specified wither as rgb or Hex values
 
       "backgroundColor": ["rgb(255, 99, 132)","rgb(54, 162, 235)"]
 
 ### How do I show quantum values on charts?
+
+![image](https://user-images.githubusercontent.com/28555025/176069012-5294df80-fbc5-44e0-8d64-bd79fe9edd78.png)
+
 Quantum values can be configured under chartOtions.options.plugins.datalabels 
    
      "chartOptions": {
