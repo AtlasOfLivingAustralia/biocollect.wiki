@@ -12,15 +12,14 @@ This can be changed at "chartjsPerRowSelected" variable. Currently it is set at 
 ### How do I add a new chart?
 All charts are contained in a JSON array called chartList. A new chart will be adding a new JSOn object to the array.
 
-  "chartjsPerRowSelected": 3,
-  "chartList": [
-    {
-      "chartOptions": ...
-    },
-    {
-      // ADD NEW CHART HERE
-    }
-  ]
+"chartList": [
+  {
+    "chartOptions": ...
+  },
+  {
+  // ADD NEW CHART HERE
+  }
+]
 
 ## How do I configure the chart type?
 Chart type can be configured under chartOptions.type
