@@ -1,10 +1,10 @@
 ## Overview
-This wiki page describes how NESP hub's charts can be configured from a chart configuration file. Almost all front end changes can be carried out by changing the chart configuration which allows high flexibility without changing code.
+This wiki page describes how a hub's dashboard charts can be configured. Almost all front end changes can be carried out by changing the chart configuration which allows high flexibility without changing code.
 
-NESP charts can be found at https://biocollect.ala.org.au/nesp/report/chartList and can only be viewed by ALA admins and NESP hub admins.
+For NESP hub, charts can be found at https://biocollect.ala.org.au/nesp/report/chartList. It can only be viewed by ALA admins and hub admins.
 
 ## Chart Config Location
-NESP chart config can be found in 'Static pages' of NESP hub (https://biocollect.ala.org.au/nesp/admin/index) under the entry 'fielddata.dashboard.dashboardConfig' in JSON format
+Chart config should be set in `Static pages` under `fielddata.dashboard.dashboardConfig` section for a hub. For example, in NESP hub it should be set in `fielddata.dashboard.dashboardConfig` on https://biocollect.ala.org.au/nesp/admin/staticPages. Chart config should be a valid JSON object.
 
 ## Configuring charts
 
