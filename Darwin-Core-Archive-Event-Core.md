@@ -116,4 +116,4 @@ URL : https://ecodata.ala.org.au/ws/project/17a7871e-15cd-43a3-b349-1161778b0aed
 Header: 
 Authorization : Bearer <JWT token obtained from Step 1>
 ```
-**Note: creating the archive can take several minutes depending on the number of activities in a project. In the next phase will make it faster.**
+**Note: creating the archive can take several minutes depending on the number of activities in a project. Next phase will make it faster.**
