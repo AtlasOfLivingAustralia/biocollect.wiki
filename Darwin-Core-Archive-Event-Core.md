@@ -44,7 +44,9 @@ Similar to the above, adding a measurement or fact is by assigning `"dwcAttribut
 ```
 ### Special case
 
-It is possible in BioCollect to have a table of measurement or fact values. The combination of header row and first column are used to derive the measurement type. Therefore, measurement type has to be programatically derived. Below is an example of one such case.
+It is possible in BioCollect to have a table of measurement or fact values. The combination of header row and first column are used to derive the measurement type. Therefore, measurement type has to be programatically derived. Below is an example of one such case. 
+
+The current data model will be available with variable name `metadata`. Hence you can do something like `metadata.description + data. dominantSpeciesPreIntervention.commonName`
 
 ```
 {
@@ -68,7 +70,7 @@ It is possible in BioCollect to have a table of measurement or fact values. The 
           ],
           "dwcAttribute": "measurementValue",
           "measurementUnit": "unitless",
-          "measurementType": "${dominantSpeciesPreIntervention.name} - Stratum"
+          "measurementType": "dominantSpeciesPreIntervention.name + '- Stratum'"
         }
       ]
     }
