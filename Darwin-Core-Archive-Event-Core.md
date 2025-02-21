@@ -1,4 +1,5 @@
 # Event Core
+## Since ecodata 5.2
 
 BioCollect hosts a lot of data which is stored in an internal format. This wiki page discusses how it can be transformed to Darwin Core Archive event core format. The structure of data is as follows. A citizen science project has multiple surveys (internally called project activity) which has multiple site visits (internally called activity). 
 
@@ -42,11 +43,11 @@ Similar to the above, adding a measurement or fact is by assigning `"dwcAttribut
       "description": "Calculated stream pollution index (SPI)"
     }
 ```
-### Special case
 
-It is possible in BioCollect to have a table of measurement or fact values. The combination of header row and first column are used to derive the measurement type. Therefore, measurement type has to be programatically derived. Below is an example of one such case. 
 
-The current data model will be available with variable name `metadata`. Hence you can do something like `metadata.description + data. dominantSpeciesPreIntervention.commonName`
+### Manipulating measurement type
+
+In BioCollect you can have a table of measurement or fact values. Sometimes it is desirable to have programatically create a measurement type for each of these values. Expression language to generate the name is Spring Expression Language (SpEL). Below is an example of one such case. 
 
 ```
 {
@@ -70,11 +71,61 @@ The current data model will be available with variable name `metadata`. Hence yo
           ],
           "dwcAttribute": "measurementValue",
           "measurementUnit": "unitless",
-          "measurementType": "dominantSpeciesPreIntervention.name + '- Stratum'"
+          "measurementType": "['dominantSpeciesPreIntervention']['scientificName'] + ' - Stratum'"
         }
       ]
     }
 ```
+For a table below values
+
+| Dominant Species | Stratum |
+|------------------|---------|
+| Acacia dealbata | Canopy |
+| Eucalyptus tumida | Midstory |
+
+MOF table will look like
+
+| Measurement Type | Measurement Use | ... |
+|------------------|---------|----------------|
+| Acacia dealbata - Stratum | Canopy | ... |
+| Eucalyptus tumida - Stratum | Midstory | ... |
+
+### Manipulating measurement value
+For use cases where data stored requires some transformation, `dwcExpression` attribute can be added to data model. For example, in case where you want `individualCount` added from multiple fields, you might do the following. It is again making use of Spring Expression Language.
+
+```
+{
+      "dataType": "list",
+      "name": "recruitment-sapling-and-seedling-count",
+      "isObject": true,
+      "columns": [
+        {
+          "dataType": "number",
+          "name": "juvenile_count",
+          "decimalPlaces": 0,
+          "dwcExpression": "(['juvenile_count'] == null ? 0 : ['juvenile_count']) + (['seedling_count'] == null ? 0 : ['seedling_count']) + (['sapling_count'] == null ? 0 :['sapling_count'])",
+          "dwcAttribute": "individualCount"
+        },
+        {
+          "dataType": "number",
+          "name": "seedling_count",
+          "decimalPlaces": 0
+        },
+        {
+          "dataType": "species",
+          "name": "species",
+          "dwcAttribute": "scientificName"
+        },
+        {
+          "dataType": "number",
+          "name": "sapling_count",
+          "decimalPlaces": 0
+        }
+    ]
+}
+```
+
+
 ##  How to access DwCA?
 
 DwCA file has to be accessed via ecodata - BioCollect’s back end system. The following APIs should be used.
@@ -87,6 +138,8 @@ Accept: application/json
 
 grant_type=client_credentials
     &scope=ecodata/read_prod
+    &client_id=...
+    &client_secret=...
 ```
 ### 2. Get list of data resource available for harvesting
 ```
