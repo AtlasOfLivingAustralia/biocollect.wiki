@@ -76,7 +76,7 @@ In BioCollect you can have a table of measurement or fact values. Sometimes it i
       ]
     }
 ```
-For a table below values
+For a table with below values
 
 | Dominant Species | Stratum |
 |------------------|---------|
@@ -125,6 +125,19 @@ For use cases where data stored requires some transformation, `dwcExpression` at
 }
 ```
 
+For a table with below values
+
+| Species | Juvenile count | Seedling count | Sampling count |
+|------------------|---------|---------|---------|
+| Acacia dealbata | 1 | 0 | 5 |
+| Eucalyptus tumida | 7 | 8 | 10 |
+
+Occurrence table will look like
+
+| Scientific name | Individual count | ... |
+|------------------|---------|----------------|
+| Acacia dealbata | 6 | ... |
+| Eucalyptus tumida | 25 | ... |
 
 ##  How to access DwCA?
 
