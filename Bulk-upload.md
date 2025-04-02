@@ -37,8 +37,8 @@ The provided Excel template will include columns such as:
 
 - **Serial Number**: A mandatory and unique identifier.
 - **Name**: A field recorded by the form. This is a text field. Note the blank cells after the first entry.
-- **Description, Category**: Two attibutes of table 1. In this example, serial 1001 has two rows in the table.
-- **Additional Info**: This is an attribute of another table. In this example, serial 1001 has two rows in the table.
+- **Description, Category**: Two attributes of table 1. In this example, serial 1001 has two rows in the table.
+- **Additional Info**: This is an attribute of another table. In this example, serial 1001 has four rows in the table.
 - **Site identifier (siteId), Latitude, Longitude**: Location fields. Provide site id or latitude and longitude in decimal.
 
 ## Upload Process
